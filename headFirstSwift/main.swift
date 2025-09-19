@@ -1,11 +1,47 @@
-//
-//  main.swift
-//  headFirstSwift
-//
-//  Created by Максим Минаков on 19.09.2025.
-//
+// Построение команды switch
 
-import Foundation
+//var number = 0
+//
+//switch number {
+//case 0:
+//    print("Zero")
+//case 1:
+//    print("One")
+//case 2:
+//    print("Two")
+//default:
+//    print("More than two")
+//}
 
-print("Hello, World!")
 
+// Постороение цикла for
+
+//for i in 0...10 {
+//    print(i)
+//}
+
+
+// Вывести нечётные числа
+
+//for i in 1...20 {
+//    print( i % 2 != 0 ? i : "" )
+//}
+
+
+// Перебор массива циклом for
+
+//var arr = ["a", "b", "c", "d", "e"]
+//
+//for ar in arr {
+//    print(ar)
+//}
+
+
+
+// while
+
+//var number = 1
+//
+//while number < 100 {
+//    number = number * 2
+//}
